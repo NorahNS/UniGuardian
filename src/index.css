@@ -1,0 +1,23 @@
+﻿:root {
+  font-family: Arial, Tahoma, sans-serif;
+  color: #17212f;
+  background: #f3f4f6;
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+body {
+  margin: 0;
+  min-width: 320px;
+}
+#root {
+  min-height: 100svh;
+  width: 100%;
+}
+button,
+input,
+select {
+  font: inherit;
+}

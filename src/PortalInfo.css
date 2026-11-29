@@ -1,0 +1,33 @@
+﻿.portal-info {
+  margin: 8px auto 0;
+  max-width: 540px;
+  font-size: 11px;
+  line-height: 1.8;
+  color: #64748b;
+}
+.portal-info summary {
+  cursor: pointer;
+  width: fit-content;
+  margin: auto;
+}
+.portal-info summary:focus-visible,
+.calculation-details summary:focus-visible {
+  outline: 2px solid #198451;
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+.portal-info p {
+  margin: 8px 0 0;
+}
+.calculation-details {
+  margin: 0 0 14px;
+  font-size: 11px;
+  color: #63796c;
+}
+.calculation-details summary {
+  cursor: pointer;
+  width: fit-content;
+}
+.calculation-details p {
+  margin: 8px 0 0;
+}

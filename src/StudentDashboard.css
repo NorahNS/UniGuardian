@@ -1,0 +1,682 @@
+﻿.student-dashboard {
+  min-height: 100svh;
+  background: #f3f4f6;
+  color: #183657;
+  font:
+    13px/1.65 Tahoma,
+    Arial,
+    sans-serif;
+  text-align: right;
+}
+.student-dashboard * {
+  box-sizing: border-box;
+}
+.student-dashboard button,
+.student-dashboard input,
+.student-dashboard select {
+  font: inherit;
+}
+.student-dashboard button {
+  cursor: pointer;
+}
+.student-dashboard button:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+.student-dashboard button:focus-visible,
+.student-dashboard a:focus-visible,
+.student-dashboard input:focus-visible,
+.student-dashboard select:focus-visible {
+  outline: 3px solid #227c62;
+  outline-offset: 3px;
+}
+.student-topbar {
+  min-height: 64px;
+  background: white;
+  border-bottom: 1px solid #e1e5eb;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 10px 28px;
+}
+.student-topbar nav {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.student-topbar a {
+  color: inherit;
+  text-decoration: none;
+}
+.student-topbar nav button {
+  background: none;
+  border: 0;
+  color: inherit;
+  padding: 0;
+}
+.student-topbar nav a:hover,
+.student-topbar nav button:hover {
+  color: #138253;
+  text-decoration: underline;
+}
+.student-user {
+  margin-inline-start: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+}
+.student-user b {
+  font-weight: 500;
+  display: block;
+}
+.student-user small {
+  display: block;
+  color: #66788e;
+}
+.mini-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #e8f4ec;
+  color: #188252;
+  font-weight: bold;
+}
+.logout-button {
+  background: transparent;
+  color: #b23d3d;
+  border: 0;
+}
+.student-content {
+  width: min(1040px, calc(100% - 48px));
+  margin: 24px auto 0;
+  scroll-margin-top: 20px;
+}
+.student-overview {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+.student-profile,
+.student-stats,
+.student-transactions,
+.gpa-card,
+.system-card {
+  border: 1px solid #e9ecf0;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 1px 2px #172e4b08;
+}
+.student-profile {
+  padding: 22px 20px 18px;
+  text-align: center;
+}
+.profile-badge {
+  display: block;
+  text-align: right;
+  color: #62816e;
+  font-size: 10px;
+}
+.student-avatar {
+  width: 86px;
+  height: 86px;
+  margin: 12px auto 16px;
+  border: 5px solid #f8faf9;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #e8f4ec;
+  color: #208653;
+  box-shadow: 0 2px 5px #152f2115;
+}
+.student-avatar svg {
+  width: 46px;
+  height: 46px;
+}
+.student-profile h2 {
+  font:
+    600 17px/1.5 Tahoma,
+    Arial,
+    sans-serif;
+  margin: 0 0 3px;
+  color: #122c42;
+}
+.profile-id {
+  font-size: 12px;
+}
+.profile-semester {
+  color: #178153;
+  font-size: 11px;
+  margin: 4px 0 22px;
+}
+.student-profile dl {
+  margin: 0;
+  text-align: right;
+}
+.student-profile dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 0;
+  border-top: 1px solid #e0e6ec;
+  font-size: 11px;
+}
+.student-profile dt {
+  color: #687d95;
+}
+.student-profile dd {
+  margin: 0;
+}
+.profile-note {
+  border-top: 1px solid #e0e6ec;
+  margin: 0;
+  padding-top: 14px;
+  color: #79899b;
+  font-size: 10px;
+}
+.student-summary {
+  display: grid;
+  gap: 12px;
+}
+.student-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: 20px 14px;
+  gap: 10px;
+}
+.student-stat {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.stat-icon {
+  flex-shrink: 0;
+  background: #e8f4ea;
+  color: #518a74;
+  width: 35px;
+  height: 35px;
+  border-radius: 7px;
+  display: grid;
+  place-items: center;
+}
+.stat-icon svg {
+  width: 18px;
+  height: 18px;
+}
+.student-stat div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.student-stat div span {
+  color: #6a7e97;
+  font-size: 10px;
+}
+.student-stat strong {
+  font-size: 13px;
+  font-weight: 500;
+}
+.student-transactions {
+  padding: 17px 12px 10px;
+}
+.transactions-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+  text-align: center;
+}
+.transactions-grid span {
+  font-size: 10px;
+  color: #6a7e97;
+  display: block;
+}
+.transactions-grid strong {
+  font-weight: 500;
+  display: block;
+  margin-top: 7px;
+}
+.student-transactions p {
+  margin: 8px 0 0;
+  font-size: 9px;
+  color: #687d95;
+  text-align: center;
+}
+.student-gpa {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.gpa-card {
+  padding: 17px 14px 22px;
+  text-align: center;
+}
+.gpa-card h3 {
+  margin: 0 0 14px;
+  font-size: 13px;
+  font-weight: 500;
+}
+.gpa-ring {
+  width: 144px;
+  height: 144px;
+  margin: auto;
+  position: relative;
+}
+.gpa-ring svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+.gpa-ring circle {
+  fill: none;
+  stroke-width: 9;
+}
+.ring-track {
+  stroke: #e8f5eb;
+}
+.ring-value {
+  stroke: #188653;
+  stroke-linecap: round;
+}
+.gpa-ring div {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.gpa-ring strong {
+  color: #122b3b;
+  font-size: 23px;
+  line-height: 1.5;
+}
+.gpa-ring small {
+  color: #6d8198;
+  font-size: 10px;
+}
+.student-systems {
+  margin-top: 30px;
+  scroll-margin-top: 24px;
+}
+.student-systems h3 {
+  font-size: 13px;
+  font-weight: 500;
+  margin: 0 0 14px;
+}
+.systems-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+.system-card {
+  min-height: 118px;
+  padding: 20px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #234567;
+  transition:
+    background 0.15s,
+    transform 0.15s;
+}
+.system-card:hover {
+  background: #f7fcf9;
+  transform: translateY(-2px);
+}
+.system-card > span {
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  background: #238654;
+  color: white;
+  border-radius: 50%;
+}
+.system-card svg {
+  width: 21px;
+  height: 21px;
+}
+.system-card strong {
+  font-weight: 500;
+  font-size: 11px;
+}
+.system-notice {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #e7f3ed;
+  border: 1px solid #b9d8c8;
+  border-radius: 9px;
+  padding: 12px;
+  margin-top: 12px;
+}
+.system-notice button {
+  margin-inline-start: auto;
+  background: none;
+  border: 0;
+  font-size: 22px;
+}
+.student-footer {
+  text-align: center;
+  color: #8592a1;
+  font-size: 10px;
+  padding: 25px 0 95px;
+}
+.student-ai-button {
+  position: fixed;
+  left: 24px;
+  bottom: 22px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 18px;
+  border: 1px solid #ffffff50;
+  border-radius: 30px;
+  background: #167c53;
+  color: white;
+  box-shadow: 0 6px 22px #164c3a33;
+  z-index: 101;
+}
+.student-ai-button > span:first-child {
+  font-size: 24px;
+  line-height: 1;
+}
+.student-chat {
+  position: fixed;
+  left: 24px;
+  bottom: 85px;
+  width: min(440px, calc(100vw - 32px));
+  height: min(650px, calc(100dvh - 112px));
+  background: white;
+  border: 1px solid #dce7e0;
+  box-shadow: 0 16px 60px #142f3733;
+  border-radius: 17px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 102;
+}
+.chat-header {
+  background: #176e4d;
+  color: white;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.chat-header small {
+  display: block;
+  font-size: 10px;
+  opacity: 0.85;
+  margin-top: 3px;
+}
+.chat-header button {
+  background: none;
+  border: 0;
+  color: white;
+  font-size: 26px;
+  padding: 0 8px;
+}
+.chat-tabs {
+  display: flex;
+  gap: 8px;
+  padding: 10px 14px;
+  border-bottom: 1px solid #e5ebe8;
+}
+.chat-tabs button {
+  flex: 1;
+  background: #f5f7f6;
+  border: 0;
+  color: #4a6659;
+  padding: 8px;
+  border-radius: 7px;
+}
+.chat-tabs button[aria-pressed='true'] {
+  background: #e4f2e9;
+  color: #16613f;
+  font-weight: bold;
+}
+.chat-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 14px;
+  overscroll-behavior: contain;
+}
+.chat-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.chat-message {
+  background: #f1f5f3;
+  padding: 12px;
+  border-radius: 11px;
+  max-width: 96%;
+  align-self: flex-start;
+  overflow-wrap: anywhere;
+}
+.chat-message.user {
+  background: #e0f1e7;
+  align-self: flex-end;
+}
+.chat-message small {
+  display: block;
+  font-size: 9px;
+  color: #63816d;
+  margin-bottom: 4px;
+}
+.chat-badge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin-bottom: 6px;
+}
+.chat-badge.ai {
+  background: #dff3e6;
+  color: #17643a;
+}
+.chat-badge.fallback {
+  background: #fff1d6;
+  color: #8a5300;
+}
+.chat-message p {
+  white-space: pre-wrap;
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.9;
+}
+.chat-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 14px;
+}
+.chat-suggestions button {
+  background: white;
+  color: #23714e;
+  border: 1px solid #bcd7c7;
+  border-radius: 20px;
+  padding: 6px 10px;
+  font-size: 10px;
+}
+.chat-form {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  border-top: 1px solid #e5ebe8;
+  background: white;
+}
+.chat-form input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #cbd8d1;
+  border-radius: 8px;
+  padding: 10px;
+  color: #193b2c;
+  background: white;
+}
+.chat-form button {
+  background: #167c53;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+.scenario h3 {
+  font-size: 14px;
+  margin: 0 0 8px;
+}
+.scenario p {
+  font-size: 11px;
+  color: #63796c;
+  margin: 0 0 12px;
+}
+.grade-policy {
+  direction: ltr;
+  text-align: right;
+}
+.scenario label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 10px 0;
+  font-size: 12px;
+}
+.scenario select {
+  padding: 8px;
+  border: 1px solid #bdd0c4;
+  border-radius: 7px;
+  background: white;
+  color: #193b2c;
+}
+.scenario-result {
+  margin-top: 14px;
+  padding: 14px;
+  background: #e8f5ed;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+@media (max-width: 850px) {
+  .student-topbar {
+    flex-wrap: wrap;
+    gap: 14px;
+    padding: 12px 20px;
+  }
+  .student-topbar nav {
+    order: 4;
+    width: 100%;
+    font-size: 11px;
+    gap: 18px;
+  }
+  .student-overview {
+    grid-template-columns: 270px minmax(0, 1fr);
+    gap: 12px;
+  }
+  .student-stats {
+    padding: 15px 10px;
+    gap: 14px;
+    grid-template-columns: 1fr;
+  }
+  .student-stat div {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 8px;
+  }
+  .gpa-ring {
+    width: 115px;
+    height: 115px;
+  }
+  .gpa-card {
+    padding: 14px 5px;
+  }
+  .systems-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 620px) {
+  .student-content {
+    width: calc(100% - 28px);
+    margin-top: 16px;
+  }
+  .student-overview {
+    grid-template-columns: 1fr;
+  }
+  .student-topbar {
+    gap: 10px;
+    padding: 10px 14px;
+  }
+  .student-user {
+    font-size: 9px;
+    gap: 5px;
+  }
+  .mini-avatar {
+    display: none;
+  }
+  .logout-button {
+    font-size: 11px !important;
+  }
+  .student-profile {
+    padding: 18px;
+  }
+  .student-profile dl div {
+    padding: 10px 0;
+  }
+  .student-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .student-stat {
+    gap: 6px;
+    flex-direction: column;
+    text-align: center;
+  }
+  .student-stat div {
+    flex-direction: column;
+    gap: 3px;
+  }
+  .transactions-grid span {
+    font-size: 9px;
+  }
+  .systems-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .student-chat {
+    left: 16px;
+    bottom: 84px;
+  }
+  .student-ai-button {
+    left: 16px;
+    bottom: 18px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .system-card {
+    transition: none;
+  }
+}
